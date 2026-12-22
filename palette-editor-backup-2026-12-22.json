@@ -1,0 +1,3045 @@
+[
+  {
+    "name": "Mosaic - new version",
+    "elements": [
+      {
+        "id": "dirt",
+        "name": "Dirt",
+        "color": "#e01b24"
+      },
+      {
+        "id": "bamboo",
+        "name": "Bamboo",
+        "color": "#f5c211"
+      },
+      {
+        "id": "sand",
+        "name": "Sand",
+        "color": "#f6f5f4"
+      },
+      {
+        "id": "grass",
+        "name": "Grass",
+        "color": "#218228"
+      },
+      {
+        "id": "stone",
+        "name": "Stone",
+        "color": "#1c71d8"
+      },
+      {
+        "id": "cristal",
+        "name": "Cristal",
+        "color": "#b621d5"
+      }
+    ],
+    "recipes": [
+      {
+        "name": "Sand Ground",
+        "sequence": [
+          "sand"
+        ],
+        "description": "1st level ground",
+        "altOrigins": [
+          [
+            "cristal",
+            "cristal",
+            "sand"
+          ],
+          [
+            "cristal",
+            "sand"
+          ],
+          [
+            "cristal",
+            "cristal",
+            "cristal",
+            "sand"
+          ]
+        ],
+        "ground": true,
+        "id": "rif7x7dli"
+      },
+      {
+        "name": "Dirt Ground",
+        "sequence": [
+          "dirt"
+        ],
+        "description": "1st level ground",
+        "altOrigins": [
+          [
+            "cristal",
+            "dirt"
+          ],
+          [
+            "cristal",
+            "cristal",
+            "dirt"
+          ],
+          [
+            "cristal",
+            "cristal",
+            "cristal",
+            "dirt"
+          ]
+        ],
+        "ground": true,
+        "id": "rons2mqil"
+      },
+      {
+        "name": "Plowed Dirt Ground",
+        "sequence": [
+          "dirt",
+          "grass",
+          "dirt"
+        ],
+        "description": "2nd level ground",
+        "altOrigins": [],
+        "ground": true,
+        "id": "rwzm6wxuy"
+      },
+      {
+        "name": "Grass Ground",
+        "sequence": [
+          "dirt",
+          "grass"
+        ],
+        "description": "2nd level ground",
+        "altOrigins": [],
+        "ground": true,
+        "id": "replzunla"
+      },
+      {
+        "name": "Reef",
+        "sequence": [
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rq305v537"
+      },
+      {
+        "name": "Stone Ground",
+        "sequence": [
+          "stone",
+          "stone"
+        ],
+        "description": "1st level ground",
+        "altOrigins": [
+          [
+            "cristal",
+            "stone"
+          ],
+          [
+            "cristal",
+            "cristal",
+            "stone"
+          ],
+          [
+            "cristal",
+            "cristal",
+            "cristal",
+            "stone"
+          ]
+        ],
+        "ground": true,
+        "id": "rqfeicvct"
+      },
+      {
+        "name": "Stone Fence",
+        "sequence": [
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rh7mnkub6"
+      },
+      {
+        "name": "Pavement Ground",
+        "sequence": [
+          "stone",
+          "stone",
+          "stone",
+          "stone"
+        ],
+        "description": "2nd or 3rd level ground",
+        "altOrigins": [],
+        "ground": true,
+        "id": "rggegqrhk"
+      },
+      {
+        "name": "Bamboo Ground",
+        "sequence": [
+          "bamboo"
+        ],
+        "description": "1st or 2nd level ground",
+        "altOrigins": [
+          [
+            "dirt",
+            "bamboo"
+          ],
+          [
+            "dirt",
+            "grass",
+            "bamboo"
+          ],
+          [
+            "sand",
+            "bamboo"
+          ],
+          [
+            "stone",
+            "stone",
+            "bamboo"
+          ],
+          [
+            "cristal",
+            "bamboo"
+          ],
+          [
+            "cristal",
+            "cristal",
+            "bamboo"
+          ],
+          [
+            "cristal",
+            "cristal",
+            "cristal",
+            "bamboo"
+          ]
+        ],
+        "ground": true,
+        "id": "rqayeyuym"
+      },
+      {
+        "name": "Adobe Ground",
+        "sequence": [
+          "sand",
+          "sand"
+        ],
+        "description": "",
+        "altOrigins": [
+          [
+            "stone",
+            "stone",
+            "sand"
+          ],
+          [
+            "dirt",
+            "sand"
+          ]
+        ],
+        "ground": true,
+        "id": "rkyjrf3ae"
+      },
+      {
+        "name": "Lilypad Ground",
+        "sequence": [
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [
+          [
+            "cristal",
+            "grass"
+          ],
+          [
+            "cristal",
+            "cristal",
+            "grass"
+          ],
+          [
+            "cristal",
+            "cristal",
+            "cristal",
+            "grass"
+          ]
+        ],
+        "ground": true,
+        "id": "rq8slwlt9"
+      },
+      {
+        "name": "Grass Bud",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rrjtrqja7"
+      },
+      {
+        "name": "Mushroom Bud",
+        "sequence": [
+          "stone",
+          "stone",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rn7l24pwz"
+      },
+      {
+        "name": "Pipe",
+        "sequence": [
+          "sand",
+          "sand",
+          "bamboo"
+        ],
+        "description": "What do they transport ?",
+        "altOrigins": [],
+        "id": "r5mbttuw2"
+      },
+      {
+        "name": "Small Light Post",
+        "sequence": [
+          "bamboo",
+          "bamboo",
+          "cristal"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "r5qit0xjx"
+      },
+      {
+        "name": "Tall Light Post",
+        "sequence": [
+          "bamboo",
+          "bamboo",
+          "cristal",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rwvdhd1g1"
+      },
+      {
+        "name": "Bamboo Pressure Plate",
+        "sequence": [
+          "bamboo",
+          "cristal"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rilhcjnjj"
+      },
+      {
+        "name": "Adobe Pressure Plate",
+        "sequence": [
+          "sand",
+          "sand",
+          "cristal"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rmfdqqkoc"
+      },
+      {
+        "name": "Pavement Pressure Plate",
+        "sequence": [
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "cristal"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rvelsjvi5"
+      },
+      {
+        "name": "Underground Cable",
+        "sequence": [
+          "cristal"
+        ],
+        "description": "Transports energy.",
+        "altOrigins": [],
+        "id": "r61d3jw8u"
+      },
+      {
+        "name": "Underground Energy Gem",
+        "sequence": [
+          "cristal",
+          "cristal"
+        ],
+        "description": "Feeds energy to all connected cables.",
+        "altOrigins": [],
+        "id": "rz39cpn5l"
+      },
+      {
+        "name": "Cable",
+        "sequence": [
+          "stone",
+          "stone",
+          "cristal"
+        ],
+        "description": "Transports energy.",
+        "altOrigins": [],
+        "id": "rfba4zfak"
+      },
+      {
+        "name": "Energy Gem",
+        "sequence": [
+          "stone",
+          "stone",
+          "cristal",
+          "cristal"
+        ],
+        "description": "Feeds energy to all connected cables.",
+        "altOrigins": [],
+        "id": "rchjd6q44"
+      },
+      {
+        "name": "Adobe Wall",
+        "sequence": [
+          "sand",
+          "sand",
+          "sand",
+          "sand"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "modifiers": [
+          {
+            "name": "Top",
+            "options": [
+              {
+                "label": "None",
+                "elements": []
+              },
+              {
+                "label": "Tiled",
+                "elements": [
+                  "dirt"
+                ]
+              },
+              {
+                "label": "Mossy",
+                "elements": [
+                  "grass"
+                ]
+              },
+              {
+                "label": "Roofed",
+                "elements": [
+                  "stone"
+                ]
+              },
+              {
+                "label": "Electro",
+                "elements": [
+                  "cristal"
+                ]
+              }
+            ]
+          }
+        ],
+        "_fold": [
+          false
+        ],
+        "id": "rw8y4wgri"
+      },
+      {
+        "name": "Bamboo Wall",
+        "sequence": [
+          "bamboo",
+          "bamboo",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "modifiers": [
+          {
+            "name": "Top",
+            "options": [
+              {
+                "label": "None",
+                "elements": []
+              },
+              {
+                "label": "Tiled",
+                "elements": [
+                  "dirt"
+                ]
+              },
+              {
+                "label": "Painted",
+                "elements": [
+                  "sand"
+                ]
+              },
+              {
+                "label": "Mossy",
+                "elements": [
+                  "grass"
+                ]
+              },
+              {
+                "label": "Roofed",
+                "elements": [
+                  "stone"
+                ]
+              },
+              {
+                "label": "Electro",
+                "elements": [
+                  "cristal"
+                ]
+              }
+            ]
+          }
+        ],
+        "_fold": [
+          false
+        ],
+        "id": "r1udu2v5g"
+      },
+      {
+        "name": "Stone Wall",
+        "sequence": [
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "modifiers": [
+          {
+            "name": "Top",
+            "options": [
+              {
+                "label": "None",
+                "elements": []
+              },
+              {
+                "label": "Tiled",
+                "elements": [
+                  "dirt"
+                ]
+              },
+              {
+                "label": "Painted",
+                "elements": [
+                  "sand"
+                ]
+              },
+              {
+                "label": "Mossy",
+                "elements": [
+                  "grass"
+                ]
+              },
+              {
+                "label": "Electro",
+                "elements": [
+                  "cristal"
+                ]
+              }
+            ]
+          }
+        ],
+        "_fold": [
+          false
+        ],
+        "id": "rheyvp91z"
+      },
+      {
+        "name": "Stone Hill",
+        "sequence": [
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "modifiers": [
+          {
+            "name": "Door",
+            "options": [
+              {
+                "label": "None",
+                "elements": []
+              },
+              {
+                "label": "Mine Entry",
+                "elements": [
+                  "bamboo"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Top",
+            "options": [
+              {
+                "label": "None",
+                "elements": []
+              },
+              {
+                "label": "Tiled",
+                "elements": [
+                  "dirt"
+                ]
+              },
+              {
+                "label": "Painted",
+                "elements": [
+                  "sand"
+                ]
+              },
+              {
+                "label": "Mossy",
+                "elements": [
+                  "grass"
+                ]
+              }
+            ]
+          }
+        ],
+        "_fold": [
+          false,
+          false
+        ],
+        "id": "r7r5xkr6f"
+      },
+      {
+        "name": "Brick Ground",
+        "sequence": [
+          "dirt",
+          "dirt"
+        ],
+        "description": "",
+        "altOrigins": [
+          [
+            "sand",
+            "dirt"
+          ],
+          [
+            "stone",
+            "stone",
+            "dirt"
+          ]
+        ],
+        "ground": true,
+        "id": "ry86u5emn"
+      },
+      {
+        "name": "Brick Pressure Plate",
+        "sequence": [
+          "dirt",
+          "dirt",
+          "cristal"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "r1tnvul83"
+      },
+      {
+        "name": "Brick Wall",
+        "sequence": [
+          "dirt",
+          "dirt",
+          "dirt",
+          "dirt"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "modifiers": [
+          {
+            "name": "Top",
+            "options": [
+              {
+                "label": "None",
+                "elements": []
+              },
+              {
+                "label": "Painted",
+                "elements": [
+                  "sand"
+                ]
+              },
+              {
+                "label": "Mossy",
+                "elements": [
+                  "grass"
+                ]
+              },
+              {
+                "label": "Roofed",
+                "elements": [
+                  "stone"
+                ]
+              },
+              {
+                "label": "Electro",
+                "elements": [
+                  "cristal"
+                ]
+              }
+            ]
+          }
+        ],
+        "_fold": [
+          false
+        ],
+        "id": "r7lnqtdom"
+      },
+      {
+        "name": "Desert Bud",
+        "sequence": [
+          "sand",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "r9xjsehrs"
+      },
+      {
+        "name": "Desert Flowers",
+        "sequence": [
+          "sand",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "fam1780334856491",
+        "family": [
+          {
+            "name": "Red Flower Cacti",
+            "element": "dirt",
+            "stages": 4
+          },
+          {
+            "name": "Yellow Flower Cacti",
+            "element": "bamboo",
+            "stages": 4
+          },
+          {
+            "name": "Spiked Cacti",
+            "element": "sand",
+            "stages": 4
+          },
+          {
+            "name": "Cacti",
+            "element": "grass",
+            "stages": 4
+          },
+          {
+            "name": "Blue Flower Cacti",
+            "element": "stone",
+            "stages": 4
+          },
+          {
+            "name": "Pink Flower Cacti",
+            "element": "cristal",
+            "stages": 4
+          }
+        ]
+      },
+      {
+        "name": "Grass Flower",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "fam1780381872407",
+        "family": [
+          {
+            "name": "Poppy",
+            "element": "dirt",
+            "stages": 4
+          },
+          {
+            "name": "Sunflower",
+            "element": "bamboo",
+            "stages": 4
+          },
+          {
+            "name": "Daisy",
+            "element": "sand",
+            "stages": 4
+          },
+          {
+            "name": "Fern",
+            "element": "grass",
+            "stages": 4
+          },
+          {
+            "name": "Bluebell",
+            "element": "stone",
+            "stages": 4
+          },
+          {
+            "name": "Hyacinth",
+            "element": "cristal",
+            "stages": 4
+          }
+        ]
+      },
+      {
+        "name": "Water Flowers",
+        "sequence": [
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "fam1780382137504",
+        "family": [
+          {
+            "name": "Cane",
+            "element": "dirt",
+            "stages": 4
+          },
+          {
+            "name": "Kingcup",
+            "element": "bamboo",
+            "stages": 4
+          },
+          {
+            "name": "White Lotus",
+            "element": "sand",
+            "stages": 4
+          },
+          {
+            "name": "Reed",
+            "element": "grass",
+            "stages": 4
+          },
+          {
+            "name": "Blue Lotus",
+            "element": "stone",
+            "stages": 4
+          },
+          {
+            "name": "Pink Lotus",
+            "element": "cristal",
+            "stages": 4
+          }
+        ]
+      },
+      {
+        "name": "Mushrooms",
+        "sequence": [
+          "stone",
+          "stone",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "fam1780382224882",
+        "family": [
+          {
+            "name": "Amanita",
+            "element": "dirt",
+            "stages": 4
+          },
+          {
+            "name": "Boletus",
+            "element": "bamboo",
+            "stages": 4
+          },
+          {
+            "name": "Button Mushroom",
+            "element": "sand",
+            "stages": 4
+          },
+          {
+            "name": "Lychen",
+            "element": "grass",
+            "stages": 4
+          },
+          {
+            "name": "Blue Pinkgill",
+            "element": "stone",
+            "stages": 4
+          },
+          {
+            "name": "Light Mushroom",
+            "element": "cristal",
+            "stages": 4
+          }
+        ]
+      },
+      {
+        "name": "Rail",
+        "sequence": [
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "bamboo"
+        ],
+        "description": "How to navigate rails ?",
+        "altOrigins": [],
+        "modifiers": [
+          {
+            "name": "Moss",
+            "options": [
+              {
+                "label": "None",
+                "elements": []
+              },
+              {
+                "label": "Mossy",
+                "elements": [
+                  "grass"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Type",
+            "options": [
+              {
+                "label": "None",
+                "elements": []
+              },
+              {
+                "label": "Platform",
+                "elements": [
+                  "stone"
+                ]
+              },
+              {
+                "label": "Powered",
+                "elements": [
+                  "cristal"
+                ]
+              }
+            ]
+          }
+        ],
+        "_fold": [
+          false,
+          false
+        ],
+        "id": "r20x997vi"
+      },
+      {
+        "name": "Potted Flower",
+        "sequence": [
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "dirt"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "modifiers": [
+          {
+            "name": "Option",
+            "options": [
+              {
+                "label": "None",
+                "elements": []
+              },
+              {
+                "label": "Red",
+                "elements": [
+                  "dirt"
+                ]
+              },
+              {
+                "label": "Orange",
+                "elements": [
+                  "dirt",
+                  "bamboo"
+                ]
+              },
+              {
+                "label": "Yellow",
+                "elements": [
+                  "bamboo"
+                ]
+              },
+              {
+                "label": "Pink",
+                "elements": [
+                  "sand",
+                  "dirt"
+                ]
+              },
+              {
+                "label": "Light Green",
+                "elements": [
+                  "sand",
+                  "grass"
+                ]
+              },
+              {
+                "label": "Light Blue",
+                "elements": [
+                  "sand",
+                  "stone"
+                ]
+              },
+              {
+                "label": "Green",
+                "elements": [
+                  "grass"
+                ]
+              },
+              {
+                "label": "Turquoise",
+                "elements": [
+                  "grass",
+                  "stone"
+                ]
+              },
+              {
+                "label": "Blue",
+                "elements": [
+                  "stone"
+                ]
+              },
+              {
+                "label": "Purple",
+                "elements": [
+                  "stone",
+                  "cristal"
+                ]
+              },
+              {
+                "label": "Lila",
+                "elements": [
+                  "cristal"
+                ]
+              }
+            ]
+          }
+        ],
+        "id": "r3cimrsz5"
+      },
+      {
+        "name": "Mesa Hill",
+        "sequence": [
+          "dirt",
+          "dirt",
+          "dirt",
+          "dirt",
+          "dirt",
+          "dirt"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "mod1781429504880",
+        "modifiers": [
+          {
+            "name": "Door",
+            "options": [
+              {
+                "label": "None",
+                "elements": []
+              },
+              {
+                "label": "Cave Entry",
+                "elements": [
+                  "bamboo"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Top",
+            "options": [
+              {
+                "label": "None",
+                "elements": []
+              },
+              {
+                "label": "Painted",
+                "elements": [
+                  "sand"
+                ]
+              },
+              {
+                "label": "Mossy",
+                "elements": [
+                  "grass"
+                ]
+              },
+              {
+                "label": "Roofed",
+                "elements": [
+                  "stone"
+                ]
+              }
+            ]
+          }
+        ],
+        "_fold": [
+          false,
+          false
+        ]
+      },
+      {
+        "name": "Stone Block",
+        "sequence": [
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "mod1781429679486",
+        "modifiers": [
+          {
+            "name": "Door",
+            "options": [
+              {
+                "label": "None",
+                "elements": []
+              },
+              {
+                "label": "Door",
+                "elements": [
+                  "bamboo"
+                ]
+              },
+              {
+                "label": "Auto Door",
+                "elements": [
+                  "bamboo",
+                  "cristal"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Top",
+            "options": [
+              {
+                "label": "None",
+                "elements": []
+              },
+              {
+                "label": "Tiled",
+                "elements": [
+                  "dirt"
+                ]
+              },
+              {
+                "label": "Painted",
+                "elements": [
+                  "sand"
+                ]
+              },
+              {
+                "label": "Mossy",
+                "elements": [
+                  "grass"
+                ]
+              }
+            ]
+          }
+        ],
+        "_fold": [
+          false,
+          false
+        ]
+      },
+      {
+        "name": "Brick Block",
+        "sequence": [
+          "dirt",
+          "dirt",
+          "dirt",
+          "dirt",
+          "dirt"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "mod1781429740453",
+        "modifiers": [
+          {
+            "name": "Door",
+            "options": [
+              {
+                "label": "None",
+                "elements": []
+              },
+              {
+                "label": "Door",
+                "elements": [
+                  "bamboo"
+                ]
+              },
+              {
+                "label": "Auto Door",
+                "elements": [
+                  "bamboo",
+                  "cristal"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Top",
+            "options": [
+              {
+                "label": "None",
+                "elements": []
+              },
+              {
+                "label": "Painted",
+                "elements": [
+                  "sand"
+                ]
+              },
+              {
+                "label": "Mossy",
+                "elements": [
+                  "grass"
+                ]
+              },
+              {
+                "label": "Roofed",
+                "elements": [
+                  "stone"
+                ]
+              }
+            ]
+          }
+        ],
+        "_fold": [
+          false,
+          false
+        ]
+      },
+      {
+        "name": "Adobe Block",
+        "sequence": [
+          "sand",
+          "sand",
+          "sand",
+          "sand",
+          "sand"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "mod1781429757975",
+        "modifiers": [
+          {
+            "name": "Door",
+            "options": [
+              {
+                "label": "None",
+                "elements": []
+              },
+              {
+                "label": "Door",
+                "elements": [
+                  "bamboo"
+                ]
+              },
+              {
+                "label": "Auto Door",
+                "elements": [
+                  "bamboo",
+                  "cristal"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Top",
+            "options": [
+              {
+                "label": "None",
+                "elements": []
+              },
+              {
+                "label": "Tiled",
+                "elements": [
+                  "dirt"
+                ]
+              },
+              {
+                "label": "Mossy",
+                "elements": [
+                  "grass"
+                ]
+              },
+              {
+                "label": "Roofed",
+                "elements": [
+                  "stone"
+                ]
+              }
+            ]
+          }
+        ],
+        "_fold": [
+          false,
+          false
+        ]
+      },
+      {
+        "name": "Granite Hill",
+        "sequence": [
+          "sand",
+          "sand",
+          "sand",
+          "sand",
+          "sand",
+          "sand"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "mod1781429783015",
+        "modifiers": [
+          {
+            "name": "Door",
+            "options": [
+              {
+                "label": "None",
+                "elements": []
+              },
+              {
+                "label": "Cavern Entry",
+                "elements": [
+                  "bamboo"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Top",
+            "options": [
+              {
+                "label": "Mossy",
+                "elements": []
+              },
+              {
+                "label": "Tiled",
+                "elements": [
+                  "dirt"
+                ]
+              },
+              {
+                "label": "Mossy",
+                "elements": [
+                  "grass"
+                ]
+              },
+              {
+                "label": "Roofed",
+                "elements": [
+                  "stone"
+                ]
+              }
+            ]
+          }
+        ],
+        "_fold": [
+          false,
+          false
+        ]
+      },
+      {
+        "name": "Pavement Lever",
+        "sequence": [
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "cristal",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "ruoqy51ff"
+      },
+      {
+        "name": "Adobe Lever",
+        "sequence": [
+          "sand",
+          "sand",
+          "cristal",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rrlfy18ma"
+      },
+      {
+        "name": "Bamboo Lever",
+        "sequence": [
+          "bamboo",
+          "cristal",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rj2s4vsap"
+      },
+      {
+        "name": "Brick Lever",
+        "sequence": [
+          "dirt",
+          "dirt",
+          "cristal",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rbkl7vrwy"
+      },
+      {
+        "name": "Bamboo Button",
+        "sequence": [
+          "bamboo",
+          "cristal",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rt81nysau"
+      },
+      {
+        "name": "Pavement Button",
+        "sequence": [
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "cristal",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "raoubb16p"
+      },
+      {
+        "name": "Adobe Button",
+        "sequence": [
+          "sand",
+          "sand",
+          "cristal",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "r64ljpxd0"
+      },
+      {
+        "name": "Brick Button",
+        "sequence": [
+          "dirt",
+          "dirt",
+          "cristal",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rr1mtir49"
+      },
+      {
+        "name": "Brick Fence",
+        "sequence": [
+          "dirt",
+          "dirt",
+          "dirt"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rrkfgforo"
+      },
+      {
+        "name": "Adobe Fence",
+        "sequence": [
+          "sand",
+          "sand",
+          "sand"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rvc965e71"
+      },
+      {
+        "name": "Plowed Bud",
+        "sequence": [
+          "dirt",
+          "grass",
+          "dirt",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "r7mzb5pyt"
+      },
+      {
+        "name": "Bamboo Fence",
+        "sequence": [
+          "bamboo",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rmy88pl91"
+      },
+      {
+        "name": "Tree Stump",
+        "sequence": [
+          "bamboo",
+          "bamboo",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rmdepmt5z"
+      },
+      {
+        "name": "Energy Inverter",
+        "sequence": [
+          "stone",
+          "stone",
+          "cristal",
+          "cristal",
+          "cristal"
+        ],
+        "description": "Feeds energy to two opposite directions (indicated by the line on it, which can be rotated using the sword). It stops feeding energy if one of its two remaining sides have energy.",
+        "altOrigins": [],
+        "id": "r13x9fodr"
+      },
+      {
+        "name": "Underground Energy Inverter",
+        "sequence": [
+          "cristal",
+          "cristal",
+          "cristal"
+        ],
+        "description": "Feeds energy to two opposite directions (indicated by the line on it, which can be rotated using the sword). It stops feeding energy if one of its two remaining sides have energy.",
+        "altOrigins": [],
+        "id": "rnycyszyz"
+      },
+      {
+        "name": "Bamboo Block",
+        "sequence": [
+          "bamboo",
+          "bamboo",
+          "bamboo",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "mod1781452364854",
+        "modifiers": [
+          {
+            "name": "Door",
+            "options": [
+              {
+                "label": "None",
+                "elements": []
+              },
+              {
+                "label": "Door",
+                "elements": [
+                  "bamboo"
+                ]
+              },
+              {
+                "label": "Auto Door",
+                "elements": [
+                  "bamboo",
+                  "cristal"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Top",
+            "options": [
+              {
+                "label": "None",
+                "elements": []
+              },
+              {
+                "label": "Tiled",
+                "elements": [
+                  "dirt"
+                ]
+              },
+              {
+                "label": "Painted",
+                "elements": [
+                  "sand"
+                ]
+              },
+              {
+                "label": "Mossy",
+                "elements": [
+                  "grass"
+                ]
+              },
+              {
+                "label": "Roofed",
+                "elements": [
+                  "stone"
+                ]
+              }
+            ]
+          }
+        ],
+        "_fold": [
+          false,
+          false
+        ]
+      },
+      {
+        "name": "Trees",
+        "sequence": [
+          "bamboo",
+          "bamboo",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "fam1781508046294",
+        "family": [
+          {
+            "name": "Mapple Tree",
+            "element": "dirt",
+            "stages": 4
+          },
+          {
+            "name": "Golden Wonder Tree",
+            "element": "bamboo",
+            "stages": 4
+          },
+          {
+            "name": "Birch Tree",
+            "element": "sand",
+            "stages": 4
+          },
+          {
+            "name": "Oak Tree",
+            "element": "grass",
+            "stages": 4
+          },
+          {
+            "name": "Fir Tree",
+            "element": "stone",
+            "stages": 4
+          },
+          {
+            "name": "Cherry Tree",
+            "element": "cristal",
+            "stages": 4
+          }
+        ]
+      },
+      {
+        "name": "Bush",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "r0xt933ac"
+      },
+      {
+        "name": "Shrub",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "fam1781981923390",
+        "family": [
+          {
+            "name": "Shrub",
+            "element": "grass",
+            "stages": 2
+          }
+        ]
+      },
+      {
+        "name": "Rock",
+        "sequence": [
+          "stone",
+          "stone",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [
+          [
+            "sand",
+            "stone"
+          ],
+          [
+            "dirt",
+            "stone"
+          ]
+        ],
+        "id": "ry4l6xlhk"
+      },
+      {
+        "name": "Cabin Entry",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rlprvrbq8"
+      },
+      {
+        "name": "",
+        "sequence": [
+          "dirt",
+          "grass",
+          "dirt",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "fam1783176986882",
+        "family": [
+          {
+            "name": "Pumpkin",
+            "element": "dirt",
+            "stages": 4
+          },
+          {
+            "name": "Wheat",
+            "element": "bamboo",
+            "stages": 4
+          },
+          {
+            "name": "Cauliflower",
+            "element": "sand",
+            "stages": 4
+          },
+          {
+            "name": "Spinach",
+            "element": "grass",
+            "stages": 4
+          },
+          {
+            "name": "Eggplant",
+            "element": "stone",
+            "stages": 4
+          },
+          {
+            "name": "Red Cabbage",
+            "element": "cristal",
+            "stages": 4
+          }
+        ]
+      }
+    ],
+    "description": "",
+    "_updated": "2026-07-12T07:29:34.274Z",
+    "_version": 100,
+    "id": "alchemy_elements"
+  },
+  {
+    "name": "Mosaic - old version",
+    "elements": [
+      {
+        "id": "dirt",
+        "name": "Dirt",
+        "color": "#e44805"
+      },
+      {
+        "id": "bamboo",
+        "name": "Bamboo",
+        "color": "#f8d50c"
+      },
+      {
+        "id": "sand",
+        "name": "Sand",
+        "color": "#efede9"
+      },
+      {
+        "id": "grass",
+        "name": "Grass",
+        "color": "#8bca15"
+      },
+      {
+        "id": "stone",
+        "name": "Stone",
+        "color": "#258ef8"
+      },
+      {
+        "id": "crystal",
+        "name": "Crystal",
+        "color": "#eb3aef"
+      }
+    ],
+    "recipes": [
+      {
+        "name": "lilypad",
+        "sequence": [
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rztqbxgns"
+      },
+      {
+        "name": "white lotus 1",
+        "sequence": [
+          "grass",
+          "sand"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rmp98367a"
+      },
+      {
+        "name": "dirt ground",
+        "sequence": [
+          "dirt"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "r6799p7c7"
+      },
+      {
+        "name": "grass ground",
+        "sequence": [
+          "dirt",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "ru4ns1etp"
+      },
+      {
+        "name": "bud",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rzqd8sokx"
+      },
+      {
+        "name": "fern 1",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rcr1b5qcj"
+      },
+      {
+        "name": "white flower 1",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "sand"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rqez5uepc"
+      },
+      {
+        "name": "yellow flower 1",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rhdj5ouav"
+      },
+      {
+        "name": "blue flower 1",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rvg0gdvak"
+      },
+      {
+        "name": "red flower 1",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "dirt"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rzlpij9jz"
+      },
+      {
+        "name": "pink flower 1",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "crystal"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "ronhm8do1"
+      },
+      {
+        "name": "reef",
+        "sequence": [
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "r2ly7erxn"
+      },
+      {
+        "name": "stone ground",
+        "sequence": [
+          "stone",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "r73c0q4yb"
+      },
+      {
+        "name": "rock",
+        "sequence": [
+          "stone",
+          "stone",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [
+          [
+            "sand",
+            "stone"
+          ],
+          [
+            "dirt",
+            "stone"
+          ],
+          [
+            "dirt",
+            "grass",
+            "stone"
+          ]
+        ],
+        "id": "rl5osd11d"
+      },
+      {
+        "name": "pavement",
+        "sequence": [
+          "stone",
+          "stone",
+          "stone",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rwo0qxh22"
+      },
+      {
+        "name": "yellow water flower 1",
+        "sequence": [
+          "grass",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "r8oqmjzcc"
+      },
+      {
+        "name": "beach",
+        "sequence": [
+          "sand"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rv00eq0dq"
+      },
+      {
+        "name": "cactus bud",
+        "sequence": [
+          "sand",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rp0d6qyh5"
+      },
+      {
+        "name": "cactus 1",
+        "sequence": [
+          "sand",
+          "grass",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "ri1sor9m8"
+      },
+      {
+        "name": "blue flower cactus 1",
+        "sequence": [
+          "sand",
+          "grass",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rig5rkih1"
+      },
+      {
+        "name": "red flower cactus 1",
+        "sequence": [
+          "sand",
+          "grass",
+          "dirt"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rcignfsnt"
+      },
+      {
+        "name": "yellow flower cactus 1",
+        "sequence": [
+          "sand",
+          "grass",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rf2268gbz"
+      },
+      {
+        "name": "pink flower cactus 1",
+        "sequence": [
+          "sand",
+          "grass",
+          "crystal"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "r6vbl74lx"
+      },
+      {
+        "name": "spiked cactus 1",
+        "sequence": [
+          "sand",
+          "grass",
+          "sand"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "r6yoyv6al"
+      },
+      {
+        "name": "fence",
+        "sequence": [
+          "dirt",
+          "grass",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rgrmfcavm"
+      },
+      {
+        "name": "rail",
+        "sequence": [
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "r4b9ethoz"
+      },
+      {
+        "name": "stone wall",
+        "sequence": [
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rmdvvm8ku"
+      },
+      {
+        "name": "stone block",
+        "sequence": [
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "ret1bngm8"
+      },
+      {
+        "name": "stone hill",
+        "sequence": [
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "r1uvs2s44"
+      },
+      {
+        "name": "rail wooden crossing",
+        "sequence": [
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "bamboo",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "r6tynjhrl"
+      },
+      {
+        "name": "rail stone crossing",
+        "sequence": [
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "bamboo",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rpjdv11gq"
+      },
+      {
+        "name": "mossy stone wall",
+        "sequence": [
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rl4ijpvfr"
+      },
+      {
+        "name": "mossy stone hill",
+        "sequence": [
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rbp36vcyi"
+      },
+      {
+        "name": "fern 2",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "grass",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rzei8if0w"
+      },
+      {
+        "name": "fern 3",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rxchpkyx5"
+      },
+      {
+        "name": "fern 4",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rb0a7v2kn"
+      },
+      {
+        "name": "schrub",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rayezv2wd"
+      },
+      {
+        "name": "pilotis",
+        "sequence": [
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "ryx7ahisk"
+      },
+      {
+        "name": "pontoon",
+        "sequence": [
+          "bamboo",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "ryhak9tw4"
+      },
+      {
+        "name": "wooden wall",
+        "sequence": [
+          "bamboo",
+          "bamboo",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rzlcphr2l"
+      },
+      {
+        "name": "stone roof covered wooden wall",
+        "sequence": [
+          "bamboo",
+          "bamboo",
+          "bamboo",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rusyfiuba"
+      },
+      {
+        "name": "water reeds 1",
+        "sequence": [
+          "grass",
+          "dirt"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rchjr1gs9"
+      },
+      {
+        "name": "blue flower 2",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "stone",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "reksvd9vz"
+      },
+      {
+        "name": "blue flower 3",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "stone",
+          "stone",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rono0oj59"
+      },
+      {
+        "name": "blue flower 4",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "stone",
+          "stone",
+          "stone",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "ritivxr0q"
+      },
+      {
+        "name": "pink flower 2",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "crystal",
+          "crystal"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rn3w0wgdw"
+      },
+      {
+        "name": "pink flower 3",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "crystal",
+          "crystal",
+          "crystal"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "ryjtmhjur"
+      },
+      {
+        "name": "pink flower 4",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "crystal",
+          "crystal",
+          "crystal",
+          "crystal"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rtxhpbbw8"
+      },
+      {
+        "name": "white flower 2",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "sand",
+          "sand"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rpxy1av0a"
+      },
+      {
+        "name": "white flower 3",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "sand",
+          "sand",
+          "sand"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "r004k9zr5"
+      },
+      {
+        "name": "white flower 4",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "sand",
+          "sand",
+          "sand",
+          "sand"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rmvuzc2v0"
+      },
+      {
+        "name": "water reeds 2",
+        "sequence": [
+          "grass",
+          "dirt",
+          "dirt"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "r5r36qnif"
+      },
+      {
+        "name": "water reeds 3",
+        "sequence": [
+          "grass",
+          "dirt",
+          "dirt",
+          "dirt"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rwcn8zgrm"
+      },
+      {
+        "name": "water reeds 4",
+        "sequence": [
+          "grass",
+          "dirt",
+          "dirt",
+          "dirt",
+          "dirt"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "re1w2b0lj"
+      },
+      {
+        "name": "yellow water flower 2",
+        "sequence": [
+          "grass",
+          "bamboo",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "raoi9o1qc"
+      },
+      {
+        "name": "yellow water flower 3",
+        "sequence": [
+          "grass",
+          "bamboo",
+          "bamboo",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rmdm6fid3"
+      },
+      {
+        "name": "yellow water flower 4",
+        "sequence": [
+          "grass",
+          "bamboo",
+          "bamboo",
+          "bamboo",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rgxy4h3rj"
+      },
+      {
+        "name": "white lotus 2",
+        "sequence": [
+          "grass",
+          "sand",
+          "sand"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rj19z9uop"
+      },
+      {
+        "name": "white lotus 3",
+        "sequence": [
+          "grass",
+          "sand",
+          "sand",
+          "sand"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rkjsoonmi"
+      },
+      {
+        "name": "white lotus 4",
+        "sequence": [
+          "grass",
+          "sand",
+          "sand",
+          "sand",
+          "sand"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "ryu7a65mq"
+      },
+      {
+        "name": "yellow flower 2",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "bamboo",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rxurxzlmg"
+      },
+      {
+        "name": "yellow flower 3",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "bamboo",
+          "bamboo",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rr8bz13c1"
+      },
+      {
+        "name": "yellow flower 4",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "bamboo",
+          "bamboo",
+          "bamboo",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rz37t194n"
+      },
+      {
+        "name": "red flower 2",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "dirt",
+          "dirt"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "ryublqq41"
+      },
+      {
+        "name": "red flower 3",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "dirt",
+          "dirt",
+          "dirt"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "r5hgqs57f"
+      },
+      {
+        "name": "red flower 4",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "dirt",
+          "dirt",
+          "dirt",
+          "dirt"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rajx42zok"
+      },
+      {
+        "name": "big schrub1",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rctbp798i"
+      },
+      {
+        "name": "big schrub2",
+        "sequence": [
+          "dirt",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rabndlh6u"
+      },
+      {
+        "name": "mossy rail",
+        "sequence": [
+          "stone",
+          "stone",
+          "stone",
+          "stone",
+          "bamboo",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "r0smn5gl6"
+      },
+      {
+        "name": "red flower cactus 2",
+        "sequence": [
+          "sand",
+          "grass",
+          "dirt",
+          "dirt"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rz3a1bwwq"
+      },
+      {
+        "name": "red flower cactus 3",
+        "sequence": [
+          "sand",
+          "grass",
+          "dirt",
+          "dirt",
+          "dirt"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rg3n694ar"
+      },
+      {
+        "name": "red flower cactus 4",
+        "sequence": [
+          "sand",
+          "grass",
+          "dirt",
+          "dirt",
+          "dirt",
+          "dirt"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rod1dmy7a"
+      },
+      {
+        "name": "yellow flower cactus 2",
+        "sequence": [
+          "sand",
+          "grass",
+          "bamboo",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "radpudqix"
+      },
+      {
+        "name": "yellow flower cactus 3",
+        "sequence": [
+          "sand",
+          "grass",
+          "bamboo",
+          "bamboo",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rtgltzesg"
+      },
+      {
+        "name": "yellow flower cactus 4",
+        "sequence": [
+          "sand",
+          "grass",
+          "bamboo",
+          "bamboo",
+          "bamboo",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rzdi5kcvu"
+      },
+      {
+        "name": "spiked cactus 2",
+        "sequence": [
+          "sand",
+          "grass",
+          "sand",
+          "sand"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rv7tc51m9"
+      },
+      {
+        "name": "spiked cactus 3",
+        "sequence": [
+          "sand",
+          "grass",
+          "sand",
+          "sand",
+          "sand"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rnhbaw0rq"
+      },
+      {
+        "name": "spiked cactus 4",
+        "sequence": [
+          "sand",
+          "grass",
+          "sand",
+          "sand",
+          "sand",
+          "sand"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rwdsuax8f"
+      },
+      {
+        "name": "cactus 2",
+        "sequence": [
+          "sand",
+          "grass",
+          "grass",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "ryzbaj2wu"
+      },
+      {
+        "name": "cactus 3",
+        "sequence": [
+          "sand",
+          "grass",
+          "grass",
+          "grass",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "r608hhujq"
+      },
+      {
+        "name": "cactus 4",
+        "sequence": [
+          "sand",
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rho7i1pjn"
+      },
+      {
+        "name": "blue flower cactus 2",
+        "sequence": [
+          "sand",
+          "grass",
+          "stone",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rf48em261"
+      },
+      {
+        "name": "blue flower cactus 3",
+        "sequence": [
+          "sand",
+          "grass",
+          "stone",
+          "stone",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "ridebtcw3"
+      },
+      {
+        "name": "blue flower cactus 4",
+        "sequence": [
+          "sand",
+          "grass",
+          "stone",
+          "stone",
+          "stone",
+          "stone"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rmtmif3x9"
+      },
+      {
+        "name": "pink flower cactus 2",
+        "sequence": [
+          "sand",
+          "grass",
+          "crystal",
+          "crystal"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "r7x2ief25"
+      },
+      {
+        "name": "pink flower cactus 3",
+        "sequence": [
+          "sand",
+          "grass",
+          "crystal",
+          "crystal",
+          "crystal"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rgpwkjlu5"
+      },
+      {
+        "name": "pink flower cactus 4",
+        "sequence": [
+          "sand",
+          "grass",
+          "crystal",
+          "crystal",
+          "crystal",
+          "crystal"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rs2l9jw3i"
+      },
+      {
+        "name": "stump",
+        "sequence": [
+          "dirt",
+          "grass",
+          "bamboo",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "r6pelahq3"
+      },
+      {
+        "name": "bamboo 1",
+        "sequence": [
+          "dirt",
+          "grass",
+          "bamboo",
+          "grass",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "roh00nhep"
+      },
+      {
+        "name": "bamboo 2",
+        "sequence": [
+          "dirt",
+          "grass",
+          "bamboo",
+          "grass",
+          "bamboo",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rmkfqigoq"
+      },
+      {
+        "name": "bamboo 3",
+        "sequence": [
+          "dirt",
+          "grass",
+          "bamboo",
+          "grass",
+          "bamboo",
+          "bamboo",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "ruhyglsrm"
+      },
+      {
+        "name": "bamboo 4",
+        "sequence": [
+          "dirt",
+          "grass",
+          "bamboo",
+          "grass",
+          "bamboo",
+          "bamboo",
+          "bamboo",
+          "bamboo"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rykc4yvp2"
+      },
+      {
+        "name": "cane 1",
+        "sequence": [
+          "grass",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rlbodbwie"
+      },
+      {
+        "name": "cane 2",
+        "sequence": [
+          "grass",
+          "grass",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "r6myzv8pj"
+      },
+      {
+        "name": "cane 3",
+        "sequence": [
+          "grass",
+          "grass",
+          "grass",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "rhbfm4vn5"
+      },
+      {
+        "name": "cane 4",
+        "sequence": [
+          "grass",
+          "grass",
+          "grass",
+          "grass",
+          "grass"
+        ],
+        "description": "",
+        "altOrigins": [],
+        "id": "riheva8kj"
+      }
+    ],
+    "description": "",
+    "_version": 1,
+    "_updated": "2026-06-25T09:24:06.285Z",
+    "id": "mosaic_nature"
+  }
+]
